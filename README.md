@@ -26,7 +26,7 @@ A Mac with a notch (it also works on other Macs as a floating island)
 macOS 14 or later (Liquid Glass needs macOS 26)
 Xcode or the Command Line Tools: xcode-select --install
 Build and run
-git clone https://github.com/YOUR-USERNAME/UglyNotch.git
+git clone https://github.com/flawedgg/UglyNotch.git
 cd UglyNotch
 ./make-app.sh
 
